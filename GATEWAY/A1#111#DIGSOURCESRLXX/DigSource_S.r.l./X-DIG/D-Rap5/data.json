@@ -89,7 +89,7 @@
     },
     {
       "traceId": "5460894e4eba1acc008f72bef80f8ec3",
-     ,
+
       "id": "84",
       "workflowInstanceId": "2.16.840.1.113883.2.9.2.150.4.4.8fe46b71d98546dc779f4a7f4859b056b254bbe56b59baa550333b2c46441c87.67936ba11a^^^^urn:ihe:iti:xdw:2013:workflowInstanceId",
       "ts": "2026-10-26T22:23:11Z"
@@ -212,7 +212,7 @@
       "id": "474",
       "workflowInstanceId": "2.16.840.1.113883.2.9.2.150.4.4.8fe46b71d98546dc779f4a7f4859b056b254bbe56b59baa550333b2c46441c87.1f345712d3^^^^urn:ihe:iti:xdw:2013:workflowInstanceId",
       "ts": "2026-10-26T22:24:02Z"
-    }
+    },
     {
       "traceId": "bba486f9efd4e32315a9f7e19b408e2d",
      
